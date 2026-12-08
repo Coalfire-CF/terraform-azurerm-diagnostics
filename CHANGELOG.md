@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.0.1](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Miscellaneous
+
+* **deps:** bump the org-actions group across 1 directory with 7 updates ([#180](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/issues/180)) ([d9d42fb](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/commit/d9d42fb44eb1b6fb69d82942a34bec8e9f2a2193))
+* **deps:** bump the org-actions group with 7 updates ([#181](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/issues/181)) ([8bc8908](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/commit/8bc8908d06436a380d1903af5a2f28275d47d6a3))
+
+
+### Documentation
+
+* wrap Markdown lines at 120 characters (Coalfire-CF/Actions[#375](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/issues/375)) ([#176](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/issues/176)) ([6c3393b](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/commit/6c3393b42a5b6f586075afc194e6c1d0529684dc))
+
 ## [3.0.0](https://github.com/Coalfire-CF/terraform-azurerm-diagnostics/compare/v2.0.0...v3.0.0) (2026-10-21)
 
 
